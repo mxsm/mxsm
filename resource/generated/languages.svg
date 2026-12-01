@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="3072" height="2048" viewBox="0 0 960 640" role="img" aria-labelledby="title description">
   <title id="title">Most Used Languages · mxsm</title>
-  <desc id="description">Language shares by bytes among the displayed languages in public, owned, non-fork repositories. Rust 87.19%, TypeScript 6.68%, Python 2.62%, PowerShell 1.91%, Java 0.98%, PLpgSQL 0.18%, Stylus 0.17%, SCSS 0.14%, Shell 0.08%, Go Template 0.04%. Updated 2026-11-25T16:19:22+00:00</desc>
+  <desc id="description">Language shares by bytes among the displayed languages in public, owned, non-fork repositories. Rust 86.06%, TypeScript 6.96%, Python 3.10%, PowerShell 1.90%, Java 1.15%, C# 0.27%, PLpgSQL 0.17%, Stylus 0.16%, SCSS 0.14%, Shell 0.08%. Updated 2026-12-01T17:06:52+00:00</desc>
   <defs>
     <linearGradient id="flap" x2="0" y2="1">
       <stop stop-color="#283c64"/><stop offset=".48" stop-color="#152747"/>
@@ -27,90 +27,90 @@
   <g font-family="Trebuchet MS, DejaVu Sans, Arial, sans-serif" font-weight="bold" font-style="italic" fill="#fff2d6">
     <text x="101" y="153" font-size="53" letter-spacing="-2" stroke="#102141" stroke-width="2" paint-order="stroke">Most Used <tspan fill="#ffc13b">Languages</tspan></text>
     <rect x="95" y="177" width="760" height="28" rx="13" fill="#111a2d" stroke="url(#gold)" stroke-width="2.3"/>
-    <g clip-path="url(#strip)"><rect x="99.0000" y="181" width="655.7002" height="20" fill="#fb7927"/>
-<rect x="754.7002" y="181" width="50.2678" height="20" fill="#159eea"/>
-<rect x="804.9680" y="181" width="19.7261" height="20" fill="#70acf4"/>
-<rect x="824.6942" y="181" width="14.3964" height="20" fill="#f4cb50"/>
-<rect x="839.0905" y="181" width="7.3953" height="20" fill="#cb772d"/>
-<rect x="846.4859" y="181" width="1.3183" height="20" fill="#8756db"/>
-<rect x="847.8042" y="181" width="1.2518" height="20" fill="#ed575c"/>
-<rect x="849.0560" y="181" width="1.0741" height="20" fill="#e562ae"/>
-<rect x="850.1301" y="181" width="0.5890" height="20" fill="#5caf5c"/>
-<rect x="850.7191" y="181" width="0.2809" height="20" fill="#20c2ce"/></g>
+    <g clip-path="url(#strip)"><rect x="99.0000" y="181" width="647.2008" height="20" fill="#fb7927"/>
+<rect x="746.2008" y="181" width="52.3411" height="20" fill="#159eea"/>
+<rect x="798.5418" y="181" width="23.3487" height="20" fill="#70acf4"/>
+<rect x="821.8905" y="181" width="14.2603" height="20" fill="#f4cb50"/>
+<rect x="836.1508" y="181" width="8.6435" height="20" fill="#cb772d"/>
+<rect x="844.7943" y="181" width="2.0570" height="20" fill="#7355dd"/>
+<rect x="846.8512" y="181" width="1.3098" height="20" fill="#8756db"/>
+<rect x="848.1610" y="181" width="1.2189" height="20" fill="#ed575c"/>
+<rect x="849.3799" y="181" width="1.0459" height="20" fill="#e562ae"/>
+<rect x="850.4258" y="181" width="0.5742" height="20" fill="#5caf5c"/></g>
     <g transform="translate(94 222)" fill="#ffcd50">
-      <title>Rust: 87.19% (61,035,142 bytes)</title>
+      <title>Rust: 86.06% (61,870,337 bytes)</title>
       <use xlink:href="#pair"/>
       <rect x="9" y="9" width="10" height="32" rx="3" fill="#fb7927" stroke="#ffedce" stroke-opacity=".52"/>
       <text x="29" y="35" font-size="26">Rust</text>
-      <text x="364" y="35" text-anchor="end" font-size="28" font-variant-numeric="tabular-nums">87.19%</text>
+      <text x="364" y="35" text-anchor="end" font-size="28" font-variant-numeric="tabular-nums">86.06%</text>
     </g>
 <g transform="translate(94 280)" fill="#fff2d6">
-      <title>TypeScript: 6.68% (4,679,127 bytes)</title>
+      <title>TypeScript: 6.96% (5,003,639 bytes)</title>
       <use xlink:href="#pair"/>
       <rect x="9" y="9" width="10" height="32" rx="3" fill="#159eea" stroke="#ffedce" stroke-opacity=".52"/>
       <text x="29" y="35" font-size="26">TypeScript</text>
-      <text x="364" y="35" text-anchor="end" font-size="28" font-variant-numeric="tabular-nums">6.68%</text>
+      <text x="364" y="35" text-anchor="end" font-size="28" font-variant-numeric="tabular-nums">6.96%</text>
     </g>
 <g transform="translate(94 338)" fill="#fff2d6">
-      <title>Python: 2.62% (1,836,186 bytes)</title>
+      <title>Python: 3.10% (2,232,063 bytes)</title>
       <use xlink:href="#pair"/>
       <rect x="9" y="9" width="10" height="32" rx="3" fill="#70acf4" stroke="#ffedce" stroke-opacity=".52"/>
       <text x="29" y="35" font-size="26">Python</text>
-      <text x="364" y="35" text-anchor="end" font-size="28" font-variant-numeric="tabular-nums">2.62%</text>
+      <text x="364" y="35" text-anchor="end" font-size="28" font-variant-numeric="tabular-nums">3.10%</text>
     </g>
 <g transform="translate(94 396)" fill="#fff2d6">
-      <title>PowerShell: 1.91% (1,340,071 bytes)</title>
+      <title>PowerShell: 1.90% (1,363,235 bytes)</title>
       <use xlink:href="#pair"/>
       <rect x="9" y="9" width="10" height="32" rx="3" fill="#f4cb50" stroke="#ffedce" stroke-opacity=".52"/>
       <text x="29" y="35" font-size="26">PowerShell</text>
-      <text x="364" y="35" text-anchor="end" font-size="28" font-variant-numeric="tabular-nums">1.91%</text>
+      <text x="364" y="35" text-anchor="end" font-size="28" font-variant-numeric="tabular-nums">1.90%</text>
     </g>
 <g transform="translate(94 454)" fill="#fff2d6">
-      <title>Java: 0.98% (688,388 bytes)</title>
+      <title>Java: 1.15% (826,290 bytes)</title>
       <use xlink:href="#pair"/>
       <rect x="9" y="9" width="10" height="32" rx="3" fill="#cb772d" stroke="#ffedce" stroke-opacity=".52"/>
       <text x="29" y="35" font-size="26">Java</text>
-      <text x="364" y="35" text-anchor="end" font-size="28" font-variant-numeric="tabular-nums">0.98%</text>
+      <text x="364" y="35" text-anchor="end" font-size="28" font-variant-numeric="tabular-nums">1.15%</text>
     </g>
 <g transform="translate(479 222)" fill="#fff2d6">
-      <title>PLpgSQL: 0.18% (122,714 bytes)</title>
+      <title>C#: 0.27% (196,638 bytes)</title>
+      <use xlink:href="#pair"/>
+      <rect x="9" y="9" width="10" height="32" rx="3" fill="#7355dd" stroke="#ffedce" stroke-opacity=".52"/>
+      <text x="29" y="35" font-size="26">C#</text>
+      <text x="364" y="35" text-anchor="end" font-size="28" font-variant-numeric="tabular-nums">0.27%</text>
+    </g>
+<g transform="translate(479 280)" fill="#fff2d6">
+      <title>PLpgSQL: 0.17% (125,213 bytes)</title>
       <use xlink:href="#pair"/>
       <rect x="9" y="9" width="10" height="32" rx="3" fill="#8756db" stroke="#ffedce" stroke-opacity=".52"/>
       <text x="29" y="35" font-size="26">PLpgSQL</text>
-      <text x="364" y="35" text-anchor="end" font-size="28" font-variant-numeric="tabular-nums">0.18%</text>
-    </g>
-<g transform="translate(479 280)" fill="#fff2d6">
-      <title>Stylus: 0.17% (116,519 bytes)</title>
-      <use xlink:href="#pair"/>
-      <rect x="9" y="9" width="10" height="32" rx="3" fill="#ed575c" stroke="#ffedce" stroke-opacity=".52"/>
-      <text x="29" y="35" font-size="26">Stylus</text>
       <text x="364" y="35" text-anchor="end" font-size="28" font-variant-numeric="tabular-nums">0.17%</text>
     </g>
 <g transform="translate(479 338)" fill="#fff2d6">
+      <title>Stylus: 0.16% (116,519 bytes)</title>
+      <use xlink:href="#pair"/>
+      <rect x="9" y="9" width="10" height="32" rx="3" fill="#ed575c" stroke="#ffedce" stroke-opacity=".52"/>
+      <text x="29" y="35" font-size="26">Stylus</text>
+      <text x="364" y="35" text-anchor="end" font-size="28" font-variant-numeric="tabular-nums">0.16%</text>
+    </g>
+<g transform="translate(479 396)" fill="#fff2d6">
       <title>SCSS: 0.14% (99,985 bytes)</title>
       <use xlink:href="#pair"/>
       <rect x="9" y="9" width="10" height="32" rx="3" fill="#e562ae" stroke="#ffedce" stroke-opacity=".52"/>
       <text x="29" y="35" font-size="26">SCSS</text>
       <text x="364" y="35" text-anchor="end" font-size="28" font-variant-numeric="tabular-nums">0.14%</text>
     </g>
-<g transform="translate(479 396)" fill="#fff2d6">
-      <title>Shell: 0.08% (54,827 bytes)</title>
+<g transform="translate(479 454)" fill="#fff2d6">
+      <title>Shell: 0.08% (54,891 bytes)</title>
       <use xlink:href="#pair"/>
       <rect x="9" y="9" width="10" height="32" rx="3" fill="#5caf5c" stroke="#ffedce" stroke-opacity=".52"/>
       <text x="29" y="35" font-size="26">Shell</text>
       <text x="364" y="35" text-anchor="end" font-size="28" font-variant-numeric="tabular-nums">0.08%</text>
     </g>
-<g transform="translate(479 454)" fill="#fff2d6">
-      <title>Go Template: 0.04% (26,147 bytes)</title>
-      <use xlink:href="#pair"/>
-      <rect x="9" y="9" width="10" height="32" rx="3" fill="#20c2ce" stroke="#ffedce" stroke-opacity=".52"/>
-      <text x="29" y="35" font-size="26">Go Template</text>
-      <text x="364" y="35" text-anchor="end" font-size="28" font-variant-numeric="tabular-nums">0.04%</text>
-    </g>
     <path d="M90 526h770" fill="none" stroke="url(#gold)" stroke-width="1.6"/>
     <g font-size="21">
       <text x="101" y="553">By code size</text>
-      <text x="848" y="553" text-anchor="end">Updated 25 Nov 2026</text>
+      <text x="848" y="553" text-anchor="end">Updated 1 Dec 2026</text>
     </g>
   </g>
 </svg>
