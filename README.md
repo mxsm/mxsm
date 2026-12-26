@@ -2,6 +2,7 @@
 
 I’m a Java and Rust developer living in Foshan and working in Guangzhou. I graduated from Hangzhou Dianzi University (HDU).
 
+- 🤖 I’m building [iEvolve](https://github.com/mxsm/iEvolve), a **local-first AI coding agent** designed to learn from your corrections and apply them in future sessions.
 - 🌱 I work on [RocketMQ Rust](https://github.com/mxsm/rocketmq-rust), [Apache RocketMQ](https://github.com/apache/rocketmq), [Apache EventMesh](https://github.com/apache/eventmesh), and [DLedger](https://github.com/openmessaging/dledger).
 - 🤝 If you’d like to work on RocketMQ Rust together, email me at [mxsm@apache.org](mailto:mxsm@apache.org).
 - 👉 [My personal website](https://blog.ljbmxsm.com)
