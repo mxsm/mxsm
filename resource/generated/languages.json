@@ -1,25 +1,25 @@
 {
   "owner": "mxsm",
-  "updated_at": "2026-12-01T17:06:52+00:00",
+  "updated_at": "2027-01-01T07:56:02+00:00",
   "languages": [
     {
       "name": "Rust",
-      "bytes": 61870337,
+      "bytes": 77634722,
       "color": "#dea584"
     },
     {
       "name": "TypeScript",
-      "bytes": 5003639,
+      "bytes": 6868902,
       "color": "#3178c6"
     },
     {
       "name": "Python",
-      "bytes": 2232063,
+      "bytes": 2635285,
       "color": "#3572A5"
     },
     {
       "name": "PowerShell",
-      "bytes": 1363235,
+      "bytes": 1372858,
       "color": "#012456"
     },
     {
@@ -29,12 +29,12 @@
     },
     {
       "name": "C#",
-      "bytes": 196638,
+      "bytes": 197812,
       "color": "#7355dd"
     },
     {
       "name": "PLpgSQL",
-      "bytes": 125213,
+      "bytes": 128327,
       "color": "#336790"
     },
     {
@@ -49,7 +49,7 @@
     },
     {
       "name": "Shell",
-      "bytes": 54891,
+      "bytes": 64093,
       "color": "#89e051"
     }
   ]
